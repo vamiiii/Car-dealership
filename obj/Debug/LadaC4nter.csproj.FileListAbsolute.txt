@@ -1,0 +1,162 @@
+F:\Курсовая работа\LadaC4nter\bin\Debug\LadaC4nter.exe.config
+F:\Курсовая работа\LadaC4nter\bin\Debug\LadaC4nter.exe
+F:\Курсовая работа\LadaC4nter\bin\Debug\LadaC4nter.pdb
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Login.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Properties.Resources.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.UserAgreement.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.exe
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.pdb
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Register.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.ResetPassword.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.CarCenter.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.SQL.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.RegisterWorker.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.WorkCenter.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.LadaShop.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Orders.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.TestDrive.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Texosmotr.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Vesta.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Largus.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Granta.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Aura.resources
+F:\Курсовая работа\LadaC4nter\obj\Debug\LadaC4nter.Niva.resources
+D:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.exe.config
+D:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.exe
+D:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.pdb
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Aura.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.CarCenter.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Granta.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.LadaShop.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Largus.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Login.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Niva.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Orders.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Properties.Resources.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Register.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.RegisterWorker.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.ResetPassword.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.SQL.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.TestDrive.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Texosmotr.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.UserAgreement.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Vesta.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.WorkCenter.resources
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.exe
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.pdb
+F:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.exe.config
+F:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.exe
+F:\Курсовая работа\LadaC4nterENG\bin\Debug\LadaC4nter.pdb
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Aura.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.CarCenter.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Granta.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.LadaShop.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Largus.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Login.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Niva.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.NivaTravel.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Orders.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Properties.Resources.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Register.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.RegisterWorker.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.ResetPassword.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.SQL.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.TestDrive.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Texosmotr.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.UserAgreement.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.Vesta.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.WorkCenter.resources
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.exe
+F:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.pdb
+D:\Курсовая работа\LadaC4nterENG\obj\Debug\LadaC4nter.NivaTravel.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.exe
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.pdb
+C:\Users\artem\Desktop\LadaC4nterENG\bin\Debug\LadaC4nter.exe.config
+C:\Users\artem\Desktop\LadaC4nterENG\bin\Debug\LadaC4nter.exe
+C:\Users\artem\Desktop\LadaC4nterENG\bin\Debug\LadaC4nter.pdb
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Aura.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.CarCenter.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Granta.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.LadaShop.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Largus.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Login.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Niva.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.NivaTravel.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Orders.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Properties.Resources.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Register.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.RegisterWorker.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.ResetPassword.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.SQL.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.TestDrive.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Texosmotr.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.UserAgreement.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.Vesta.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.WorkCenter.resources
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+C:\Users\artem\Desktop\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+F:\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.exe.config
+F:\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.exe
+F:\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.pdb
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Aura.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.CarCenter.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Granta.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.LadaShop.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Largus.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Login.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Niva.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.NivaTravel.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Orders.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Properties.Resources.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Register.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.RegisterWorker.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.ResetPassword.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.SQL.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.TestDrive.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Texosmotr.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.UserAgreement.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Vesta.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.WorkCenter.resources
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.exe
+F:\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.pdb
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.exe.config
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.exe
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.AssemblyReference.cache
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.exe.config
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Aura.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.CarCenter.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Granta.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.LadaShop.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Largus.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Login.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Niva.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.NivaTravel.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Orders.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Properties.Resources.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Register.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.RegisterWorker.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.ResetPassword.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.SQL.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.TestDrive.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Texosmotr.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.UserAgreement.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.Vesta.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.WorkCenter.resources
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.GenerateResource.cache
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.csproj.CoreCompileInputs.cache
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.exe
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\obj\Debug\LadaC4nter.pdb
+C:\Users\iv_la\OneDrive\Рабочий стол\курсовая\Финалочка\LadaC4nterENG\bin\Debug\LadaC4nter.pdb
